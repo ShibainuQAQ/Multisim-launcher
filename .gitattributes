@@ -1,0 +1,4 @@
+# Keep Windows batch files byte-for-byte: cmd.exe is happiest with CRLF,
+# and this keeps the raw single-file download usable as well.
+*.cmd -text
+*.bat -text
