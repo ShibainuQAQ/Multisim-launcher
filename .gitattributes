@@ -2,3 +2,5 @@
 # and this keeps the raw single-file download usable as well.
 *.cmd -text
 *.bat -text
+# PowerShell helper: normal text, checked out with CRLF on Windows.
+*.ps1 text eol=crlf
